@@ -1,2 +1,11 @@
-# movie-review-sentiment-analysis
-Movie Review Sentiment Analysis using Streamlit and OMDb API — An interactive web app to analyze movie review sentiments with autocomplete movie search and detailed movie info powered by OMDb API. Built with Python, Streamlit, and a logistic regression model.
+# Sentiment Analysis of Movie Reviews 🎬
+
+This is a Streamlit web application that allows users to analyze the sentiment of movie reviews. Users can search for movies with autocomplete suggestions, view detailed movie information fetched from the OMDb API (including poster, genre, year, IMDb rating, and plot), write their own reviews, and get real-time sentiment analysis indicating whether the review is positive or negative.
+
+## Features
+
+- Autocomplete movie title search using OMDb API
+- Display movie details including poster, genre, year, IMDb rating, and plot
+- User review input with sentiment classification (Positive/Negative)
+- Recent analysis history displayed on the app
+- Built with Python, Streamlit, and a trained sentiment analysis model using Logistic Regression and TF-IDF vectorization
